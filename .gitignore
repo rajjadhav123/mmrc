@@ -1,0 +1,8 @@
+.env
+node_modules/
+client/dist/
+client/public/logo.png
+data/
+backups/
+logs/
+*.dump
